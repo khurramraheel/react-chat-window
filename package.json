@@ -4,10 +4,10 @@
   "description": "react-chat-window React component",
   "main": "dist/index.js",
   "scripts": {
-    "build": "webpack",
-    "build-demo": "npm run build && webpack --config webpack.config.dev.js",
+    "build": "node init && webpack",
+    "build-demo": "node init && npm run build && webpack --config webpack.config.dev.js",
     "lint": "eslint src demo/src",
-    "start": "npm run build && webpack-dev-server --config webpack.config.dev.js",
+    "start": "node init && npm run build && webpack-dev-server --config webpack.config.dev.js",
     "prepublish": "npm run build",
     "gh:publish": "npm run build-demo && gh-pages -d demo/dist",
     "clean": "rm -rf demo/dist ; rm -rf dist"

@@ -11,3 +11,4 @@ package-lock.json
 
 # Editors
 .DS_Store
+config.bat
